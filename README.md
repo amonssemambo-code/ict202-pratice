@@ -1,2 +1,2 @@
-# ict202-pratice
+# ict202-practice
 programming fundamentals 
